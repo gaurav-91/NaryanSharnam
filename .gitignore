@@ -1,0 +1,9 @@
+## Secerts , Personal configuration and other sensitive files to be excluded
+.env, *.pem, *.tfvars, backend.hcl
+
+
+### Terraform related file to be excluded
+*.tfstate
+*.tfstate.*
+
+.terraform/, node_modules/
