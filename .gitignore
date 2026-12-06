@@ -7,4 +7,8 @@
 *.tfstate.*
 *.tfvars
 !*.tfvars.example
-.terraform/, node_modules/
+*/.terraform/* 
+# Terraform
+.terraform/
+crash.log
+backend.hcl
